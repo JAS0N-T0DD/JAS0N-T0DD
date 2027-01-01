@@ -28,10 +28,10 @@ $\color{#7b1103}{\textsf{𝒀𝒐𝒖 𝒄𝒂𝒏𝒕 𝒔𝒕𝒐𝒑 𝒄𝒓
   $\color{#7b1103}{\textsf{𝑩𝒖𝒕 𝒘𝒉𝒂𝒕 𝒅𝒐 𝒚𝒐𝒖 𝒅𝒐 𝒘𝒊𝒕𝒉 𝒕𝒉𝒆 𝒐𝒏𝒆𝒔 𝒘𝒉𝒐 𝒂𝒓𝒆𝒏'𝒕}} \color{#f8ecac}{\textsf{ 𝒂𝒇𝒓𝒂𝒊𝒅?}}$
 
 <p align="center">
-  $\color{#7b1103}{\textsf{𝑰'𝒎 𝒅𝒐𝒊𝒏𝒈 𝒘𝒉𝒂𝒕 𝒚𝒐𝒖 𝒘𝒐𝒏'𝒕, 𝑰'𝒎 𝒕𝒂𝒌𝒊𝒏𝒈 𝒕𝒉𝒆𝒎 𝒐𝒖𝒕.}}$
+$\color{#7b1103}{\textsf{𝑰'𝒎 𝒅𝒐𝒊𝒏𝒈 𝒘𝒉𝒂𝒕 𝒚𝒐𝒖 𝒘𝒐𝒏'𝒕, 𝑰'𝒎 𝒕𝒂𝒌𝒊𝒏𝒈 𝒕𝒉𝒆𝒎 𝒐𝒖𝒕.}}$
 
  
-
+<p align="center">
 <img width="500" height="260" alt="LIB6358" src="https://github.com/user-attachments/assets/ef7bbb90-506e-4fe5-9ec5-a9b904de8f0f" />
 
 
