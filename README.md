@@ -7,7 +7,7 @@ $\color{#72090f}{\textsf{𝑰 𝒘𝒊𝒍𝒍 𝒕𝒂𝒌𝒆 𝒕𝒉𝒊𝒔
 # 
 
 <p align="center">
-$\color{#7b1103}{\textsf{ Call me Kara or Rayne idm either}}$
+$\color{#7b1103}{\textsf{ Call me Kara/Rayne/Lyn idm which one}}$
 
 <p align="center">
   $\color{#7b1103}{\textsf{If you see me around pt feel free to int !! I'm super nice and love making new friends / acquaintances.}}$
