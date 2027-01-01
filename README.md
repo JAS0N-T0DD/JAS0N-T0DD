@@ -36,6 +36,11 @@ $\color{#7b1103}{\textsf{𝑰'𝒎 𝒅𝒐𝒊𝒏𝒈 𝒘𝒉𝒂𝒕 𝒚�
 
 
 # 
+<p align="center">
+<img width="99" height="55" alt="tumblr_pgef2uZbKY1xzybrpo2_100" src="https://github.com/user-attachments/assets/ce101fc9-68b5-401c-b56f-f41efb855ab5" /> <img width="150" height="20" alt="tumblr_inline_pcjgdawteA1vss73l_1280" src="https://github.com/user-attachments/assets/10768f1f-b977-482a-b346-2777ce4f84b5" /> <img width="101" height="57" alt="tumblr_inline_pe6lc7ijO61v11djx_1280" src="https://github.com/user-attachments/assets/9a3b2ff9-69b7-4f5c-90ec-571dff40647a" />
+
+
+# 
 
 <p align="center">
 $\color{#f8ecac}{\textsf{Read.me eye art By @dziapk0 on Twitter}}$
