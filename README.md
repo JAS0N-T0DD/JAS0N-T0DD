@@ -38,4 +38,8 @@ $\color{#7b1103}{\textsf{𝑰'𝒎 𝒅𝒐𝒊𝒏𝒈 𝒘𝒉𝒂𝒕 𝒚�
 # 
 
 <p align="center">
+ <strong>links ↴</strong><br />
+        <a href="https://bullet4myvalentine.atabook.org">Atabook</a> &nbsp;•&nbsp;
+        <a href="https://jas0nt0d.straw.page">Strawpage</a>
+<p align="center">
 $\color{#f8ecac}{\textsf{Read.me eye art By @dziapk0 on Twitter}}$
