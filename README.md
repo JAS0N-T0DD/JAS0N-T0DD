@@ -10,10 +10,15 @@ $\color{#72090f}{\textsf{𝑰 𝒘𝒊𝒍𝒍 𝒕𝒂𝒌𝒆 𝒕𝒉𝒊𝒔
 $\color{#7b1103}{\textsf{ Call me Kara or Rayne idm either}}$
 
 <p align="center">
-  $\color{#7b1103}{\textsf{If you see me around pt feel free to int !! I'm super nice and love making new friends / acquaintances. I do get a bit nervous around some people, habit from not socializing much sadly, but please don't let that stop you from interacting.}}$
+  $\color{#7b1103}{\textsf{If you see me around pt feel free to int !! I'm super nice and love making new friends / acquaintances.}}$
 
-#
+<p align="center">
+  $\color{#7b1103}{\textsf{I do get a bit nervous around some people,}}$ 
+  $\color{#7b1103}{\textsf{habit from not socializing much sadly, but please don't let that stop you from interacting.}}$
 
+  #
+
+<img width="1000" height="266" alt="download (8)" src="https://github.com/user-attachments/assets/bce2d066-6592-47d8-9330-bb7f0b30e6f1" />
 
 
 
