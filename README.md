@@ -18,10 +18,24 @@ $\color{#7b1103}{\textsf{ Call me Kara or Rayne idm either}}$
 
   #
 
-<img width="1000" height="266" alt="download (8)" src="https://github.com/user-attachments/assets/bce2d066-6592-47d8-9330-bb7f0b30e6f1" />
-
-
+<p align="center">
+$\color{#7b1103}{\textsf{𝒀𝒐𝒖 𝒄𝒂𝒏𝒕 𝒔𝒕𝒐𝒑 𝒄𝒓𝒊𝒎𝒆.}}$ 
+  $\color{#7b1103}{\textsf{𝑻𝒉𝒂𝒕'𝒔 𝒘𝒉𝒂𝒕 𝒚𝒐𝒖 𝒏𝒆𝒗𝒆𝒓 𝒖𝒏𝒅𝒆𝒓𝒔𝒕𝒐𝒐𝒅.}}$
+  $\color{#7b1103}{\textsf{𝑰'𝒎 𝒄𝒐𝒏𝒕𝒓𝒐𝒍𝒍𝒊𝒏𝒈 𝒊𝒕.}}$
 
 <p align="center">
-Read.me eye art By @dziapk0 on Twitter
-  
+  $\color{#7b1103}{\textsf{𝒀𝒐𝒖 𝒘𝒂𝒏𝒏𝒂 𝒓𝒖𝒍𝒆 𝒕𝒉𝒆𝒎 𝒃𝒚 𝒇𝒆𝒂𝒓.}}$
+  $\color{#7b1103}{\textsf{𝑩𝒖𝒕 𝒘𝒉𝒂𝒕 𝒅𝒐 𝒚𝒐𝒖 𝒅𝒐 𝒘𝒊𝒕𝒉 𝒕𝒉𝒆 𝒐𝒏𝒆𝒔 𝒘𝒉𝒐 𝒂𝒓𝒆𝒏'𝒕}} \color{#f8ecac}{\textsf{ 𝒂𝒇𝒓𝒂𝒊𝒅?}}$
+
+<p align="center">
+  $\color{#7b1103}{\textsf{𝑰'𝒎 𝒅𝒐𝒊𝒏𝒈 𝒘𝒉𝒂𝒕 𝒚𝒐𝒖 𝒘𝒐𝒏'𝒕, 𝑰'𝒎 𝒕𝒂𝒌𝒊𝒏𝒈 𝒕𝒉𝒆𝒎 𝒐𝒖𝒕.}}$
+
+ 
+
+<img width="500" height="260" alt="LIB6358" src="https://github.com/user-attachments/assets/ef7bbb90-506e-4fe5-9ec5-a9b904de8f0f" />
+
+
+# 
+
+<p align="center">
+$\color{#f8ecac}{\textsf{Read.me eye art By @dziapk0 on Twitter}}$
